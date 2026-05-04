@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health: Why Sleep is Your Best Medicine | Dr. Jagadeesh Kumar</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap');
+        
+        :root {
+            --primary-orange: #f97316;
+            --primary-green: #10b981;
+            --deep-forest: #064e3b;
+            --bg-color: #fffaf5;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-color);
+            color: #334155;
+            scroll-behavior: smooth;
+        }
+
+        /* Smooth Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #fff; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--primary-green); }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary-orange), var(--primary-green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(249, 115, 22, 0.1);
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+    </style>
+</head>
+<body class="antialiased selection:bg-green-100 selection:text-green-900">
+
+    <nav class="fixed w-full top-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex justify-between items-center">
+            
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center text-white font-bold shadow-lg shadow-green-500/20 group-hover:rotate-6 transition-transform">
+                    Dr
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-slate-900 text-lg leading-none">Jagadeesh Kumar</span>
+                    <span class="text-[10px] font-bold text-orange-500 uppercase tracking-widest mt-0.5">Wellness Hub</span>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#science" class="text-sm font-bold text-slate-500 hover:text-green-600 transition-colors">The Science</a>
+                <a href="#benefits" class="text-sm font-bold text-slate-500 hover:text-green-600 transition-colors">Benefits</a>
+                <a href="#tips" class="text-sm font-bold text-slate-500 hover:text-green-600 transition-colors">Sleep Tips</a>
+                <button class="px-6 py-2.5 bg-orange-500 text-white rounded-full font-bold text-sm shadow-lg shadow-orange-500/20 hover:bg-orange-600 hover:-translate-y-0.5 transition-all">
+                    Book Session
+                </button>
+            </div>
+
+            <button class="md:hidden text-slate-800 text-2xl">
+                <i class="ri-menu-4-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-16 md:pt-40 md:pb-24 px-4 relative overflow-hidden">
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-green-200/20 rounded-full blur-[100px] -z-10 animate-float"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-orange-200/20 rounded-full blur-[100px] -z-10"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="inline-block px-4 py-1.5 mb-6 bg-white border border-green-100 rounded-full text-[10px] font-black uppercase tracking-[0.2em] text-green-600 shadow-sm animate-float">
+                Mental Wellness Series
+            </span>
+            
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-black text-slate-900 leading-[1.1] mb-8">
+                Mental Health: Why Sleep is <br>
+                <span class="gradient-text">Your Best Medicine</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed mb-10">
+                Sleep isn't just about rest; it's an active mental therapy. Discover how quality shut-eye can reset your brain, reduce anxiety, and improve emotional stability.
+            </p>
+
+            <div class="flex flex-wrap justify-center items-center gap-4 md:gap-8 text-sm font-bold text-slate-500 border-t border-orange-100/50 pt-8 inline-block">
+                <div class="flex items-center gap-3">
+                    <img src="images/doctor.jpeg" class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-md" alt="Dr. Jagadeesh">
+                    <div class="text-left">
+                        <p class="text-slate-900 leading-none">Dr. Jagadeesh Kumar</p>
+                        <p class="text-xs font-normal mt-0.5">Consultant Physician</p>
+                    </div>
+                </div>
+                <div class="h-8 w-px bg-slate-200 hidden md:block"></div>
+                <div class="flex items-center gap-2">
+                    <i class="ri-calendar-event-line text-orange-500 text-lg"></i>
+                    <span>Nov 15, 2026</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="ri-time-line text-green-500 text-lg"></i>
+                    <span>8 Min Read</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 pb-24">
+        <div class="grid lg:grid-cols-12 gap-12">
+            
+            <aside class="hidden lg:block lg:col-span-3">
+                <div class="sticky top-28 space-y-8">
+                    <div>
+                        <h3 class="font-black text-slate-900 text-xs uppercase tracking-widest mb-6 pl-2 border-l-4 border-orange-500">In This Article</h3>
+                        <nav class="space-y-2">
+                            <a href="#science" class="block px-4 py-2 rounded-lg text-sm font-bold text-slate-600 hover:bg-white hover:text-orange-600 hover:shadow-sm transition-all">1. The Brain on Sleep</a>
+                            <a href="#benefits" class="block px-4 py-2 rounded-lg text-sm font-bold text-slate-600 hover:bg-white hover:text-green-600 hover:shadow-sm transition-all">2. Emotional Reset</a>
+                            <a href="#tips" class="block px-4 py-2 rounded-lg text-sm font-bold text-slate-600 hover:bg-white hover:text-blue-600 hover:shadow-sm transition-all">3. Sleep Hygiene 101</a>
+                        </nav>
+                    </div>
+
+                    <div class="p-6 bg-gradient-to-br from-green-50 to-emerald-100 rounded-[2rem] border border-green-200 relative">
+                        <i class="ri-double-quotes-l text-4xl text-green-300 absolute top-4 left-4"></i>
+                        <p class="text-sm font-bold text-green-900 relative z-10 italic mt-6 mb-4">
+                            "A good laugh and a long sleep are the two best cures for anything."
+                        </p>
+                        <p class="text-xs font-black text-green-600 uppercase tracking-wider">— Irish Proverb</p>
+                    </div>
+                </div>
+            </aside>
+
+            <article class="lg:col-span-6 space-y-12">
+                
+                <div class="rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white relative group">
+                    <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1541781777621-af13943727dd?auto=format&fit=crop&q=80&w=1200" 
+                         alt="Peaceful Sleep" 
+                         class="w-full h-[350px] md:h-[450px] object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+
+                <div class="prose prose-lg text-slate-600 leading-relaxed" id="science">
+                    <p class="text-xl md:text-2xl font-bold text-slate-900 border-l-4 border-green-500 pl-6 mb-8">
+                        We often view sleep as "downtime" where nothing happens. In reality, your brain is working its hardest when you are asleep—cleaning toxins, processing emotions, and repairing neural pathways.
+                    </p>
+                    <p>
+                        Chronic sleep deprivation is now linked to increased risks of depression, anxiety, and burnout. It's not just about feeling tired; it's about your brain's ability to cope with the world.
+                    </p>
+                </div>
+
+                
+
+                <div id="benefits" class="space-y-8">
+                    <h2 class="text-3xl font-black text-slate-900 flex items-center gap-3">
+                        <span class="w-10 h-10 rounded-xl bg-orange-100 flex items-center justify-center text-orange-600 text-xl"><i class="ri-brain-line"></i></span>
+                        How Sleep Heals The Mind
+                    </h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="p-6 bg-white rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-lg transition-all group">
+                            <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                                <i class="ri-emotion-happy-line text-2xl"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2">Emotional Processing</h3>
+                            <p class="text-sm text-slate-500">During REM sleep, the brain processes emotional experiences, taking the "sting" out of painful memories.</p>
+                        </div>
+
+                        <div class="p-6 bg-white rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-lg transition-all group">
+                            <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                                <i class="ri-lightbulb-flash-line text-2xl"></i>
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2">Cognitive Clarity</h3>
+                            <p class="text-sm text-slate-500">Deep sleep clears out metabolic waste products (like beta-amyloid) from the brain, preventing brain fog.</p>
+                        </div>
+
+                        <div class="md:col-span-2 p-8 bg-gradient-to-r from-slate-900 to-slate-800 rounded-[2rem] text-white relative overflow-hidden">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-green-500/20 rounded-full blur-3xl"></div>
+                            <div class="flex items-start gap-6 relative z-10">
+                                <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-2xl text-green-400 shrink-0">
+                                    <i class="ri-mental-health-line"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-xl mb-2">Anxiety Reduction</h3>
+                                    <p class="text-slate-300 text-sm leading-relaxed">
+                                        Studies show that a sleepless brain triggers the amygdala (fear center) to overreact to negative stimuli by up to 60%. Sleep resets this alarm system.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tips" class="bg-white border border-slate-100 rounded-[2.5rem] p-8 md:p-10 shadow-xl shadow-orange-500/5">
+                    <h2 class="text-3xl font-black text-slate-900 mb-8">The Sleep Hygiene Protocol</h2>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4 p-4 rounded-2xl hover:bg-orange-50 transition-colors">
+                            <div class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 shrink-0 font-bold">1</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">The 10-3-2-1 Rule</h4>
+                                <p class="text-sm text-slate-500 mt-1">No caffeine 10 hours before bed, no food 3 hours before, no work 2 hours before, and no screens 1 hour before.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 p-4 rounded-2xl hover:bg-green-50 transition-colors">
+                            <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 shrink-0 font-bold">2</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Cool & Dark</h4>
+                                <p class="text-sm text-slate-500 mt-1">Keep your room temperature around 18-20°C and use blackout curtains. Melatonin loves darkness.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 p-4 rounded-2xl hover:bg-blue-50 transition-colors">
+                            <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 shrink-0 font-bold">3</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Consistent Schedule</h4>
+                                <p class="text-sm text-slate-500 mt-1">Wake up at the same time every day, even on weekends. This anchors your circadian rhythm.</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    
+                </div>
+
+                <div class="flex items-center gap-6 p-6 bg-orange-50 rounded-3xl border border-orange-100">
+                    <img src="images/doctor.jpeg" class="w-16 h-16 rounded-full object-cover border-2 border-white shadow-md" alt="Dr. Jagadeesh">
+                    <div>
+                        <p class="text-sm text-slate-600 italic mb-2">"If you are treating anxiety or depression without addressing sleep quality, you are fighting an uphill battle. Fix your sleep, fix your mind."</p>
+                        <p class="font-bold text-slate-900 text-xs uppercase tracking-widest">— Dr. Jagadeesh Kumar</p>
+                    </div>
+                </div>
+
+            </article>
+
+            <aside class="lg:col-span-3 space-y-8">
+                
+                <div class="sticky top-28">
+                    <div class="bg-slate-900 text-white p-8 rounded-[2.5rem] relative overflow-hidden group">
+                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-green-500 rounded-full blur-3xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
+                        
+                        <h3 class="text-xl font-bold mb-4">Struggling with Insomnia?</h3>
+                        <p class="text-xs text-slate-400 mb-8 leading-relaxed">Chronic sleep issues can be a sign of underlying health conditions. Let's evaluate your health.</p>
+                        
+                        <button class="w-full py-3.5 bg-green-500 text-white rounded-xl text-xs font-black uppercase tracking-widest hover:bg-white hover:text-green-600 transition-colors shadow-lg shadow-green-500/20">
+                            Book Consultation
+                        </button>
+                        
+                        <div class="mt-6 flex justify-center items-center gap-2 text-[10px] text-slate-500 font-bold uppercase tracking-widest">
+                            <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                            Available Today
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-black text-slate-900 text-xs uppercase tracking-widest mb-6">Read Next</h4>
+                    <div class="space-y-4">
+                        <a href="#" class="group block bg-white p-4 rounded-3xl border border-slate-100 hover:shadow-md transition-all">
+                            <div class="flex gap-4">
+                                <div class="w-16 h-16 rounded-2xl bg-orange-100 overflow-hidden shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=200" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-slate-900 text-sm leading-tight group-hover:text-orange-600 transition-colors">Boost Immunity Naturally</h5>
+                                    <p class="text-[10px] text-slate-400 mt-2 font-bold uppercase">6 Min Read</p>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="group block bg-white p-4 rounded-3xl border border-slate-100 hover:shadow-md transition-all">
+                            <div class="flex gap-4">
+                                <div class="w-16 h-16 rounded-2xl bg-green-100 overflow-hidden shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&q=80&w=200" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-slate-900 text-sm leading-tight group-hover:text-green-600 transition-colors">Understanding Blood Pressure</h5>
+                                    <p class="text-[10px] text-slate-400 mt-2 font-bold uppercase">5 Min Read</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-orange-50 p-6 rounded-[2rem] border border-orange-100 text-center">
+                    <div class="w-12 h-12 bg-orange-500 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl shadow-lg shadow-orange-500/20">
+                        <i class="ri-mail-star-line"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900 mb-2">Sleep Better Tips</h4>
+                    <p class="text-xs text-slate-500 mb-4">Weekly advice on sleep hygiene and mental wellness.</p>
+                    <div class="relative">
+                        <input type="email" placeholder="Email Address" class="w-full pl-4 pr-12 py-3 rounded-xl bg-white text-xs border border-orange-200 focus:outline-none focus:border-orange-500">
+                        <button class="absolute right-2 top-2 w-8 h-8 bg-slate-900 text-white rounded-lg flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-slate-100 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+            <div class="md:col-span-2">
+                <div class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 bg-green-500 rounded-lg flex items-center justify-center text-white font-bold text-sm">Dr</div>
+                    <span class="font-black text-slate-900 text-lg">Jagadeesh Kumar</span>
+                </div>
+                <p class="text-slate-500 text-sm leading-relaxed max-w-sm">
+                    Dedicated to providing comprehensive healthcare with a focus on holistic wellness, mental health, and chronic disease management.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-sm text-slate-500 font-medium">
+                    <li><a href="#" class="hover:text-orange-600 transition-colors">About Doctor</a></li>
+                    <li><a href="#" class="hover:text-orange-600 transition-colors">Services</a></li>
+                    <li><a href="#" class="hover:text-orange-600 transition-colors">Health Blog</a></li>
+                    <li><a href="#" class="hover:text-orange-600 transition-colors">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-6">Contact</h4>
+                <ul class="space-y-3 text-sm text-slate-500 font-medium">
+                    <li class="flex items-center gap-3"><i class="ri-map-pin-line text-green-500"></i> Jubilee Hills, Hyderabad</li>
+                    <li class="flex items-center gap-3"><i class="ri-mail-line text-green-500"></i> contact@drjagadeesh.com</li>
+                    <li class="flex items-center gap-3"><i class="ri-phone-line text-green-500"></i> +91 99999 99999</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-slate-50">
+            <p class="text-slate-400 text-xs font-bold">© 2026 Dr. Jagadeesh Kumar. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

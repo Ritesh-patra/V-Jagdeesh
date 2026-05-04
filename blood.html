@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding Blood Pressure | Dr. Jagadeesh Kumar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+        
+        :root {
+            --primary-orange: #f97316;
+            --primary-green: #10b981;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fffaf5;
+            overflow-x: hidden;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #f97316, #10b981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Smooth scroll for mobile */
+        html { scroll-behavior: smooth; }
+
+        /* Custom Scrollbar for better UI */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: #f97316; border-radius: 10px; }
+    </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+    <nav class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-orange-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 md:h-20 flex justify-between items-center">
+            <div class="flex items-center gap-2 md:gap-3">
+                <div class="w-8 h-8 md:w-10 md:h-10 bg-orange-500 rounded-lg md:rounded-xl flex items-center justify-center text-white font-bold shadow-lg text-sm md:text-lg">Dr</div>
+                <span class="font-extrabold text-slate-900 text-base md:text-xl tracking-tight leading-tight">Jagadeesh <br class="block md:hidden"> Kumar</span>
+            </div>
+            <a href="index.html" class="px-4 py-1.5 md:px-6 md:py-2.5 bg-green-600 text-white rounded-full font-bold text-xs md:text-sm hover:bg-orange-600 transition-all shadow-md shadow-green-600/20">
+                Home
+            </a>
+        </div>
+    </nav>
+
+    <main class="pt-24 md:pt-40 pb-20 px-4 md:px-6 max-w-5xl mx-auto">
+        
+        <header class="text-center mb-8 md:mb-16">
+            <span class="inline-block px-3 py-1 bg-orange-100 text-orange-600 rounded-full text-[9px] md:text-[10px] font-black uppercase tracking-[0.2em] mb-4">
+                Health Insights
+            </span>
+            <h1 class="text-3xl md:text-6xl font-extrabold text-slate-900 leading-tight mb-6 md:mb-8">
+                Understanding Blood Pressure: <br>
+                <span class="gradient-text italic">The Silent Killer</span>
+            </h1>
+            
+            <div class="inline-flex items-center gap-3 py-4 border-y border-orange-100/50 w-full justify-center">
+                <img src="images/doctor.jpeg" class="w-10 h-10 rounded-full object-cover border-2 border-orange-500 shadow-sm" alt="Dr. Jagadeesh">
+                <div class="text-left">
+                    <p class="text-slate-900 font-bold text-sm md:text-base">Dr. Jagadeesh Kumar V</p>
+                    <p class="text-slate-500 text-[10px] md:text-xs font-semibold">Consultant Physician • 5 min read</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-xl mb-12 border-4 md:border-8 border-white relative group">
+            <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&q=80&w=1200" alt="Blood Pressure Concept" class="w-full h-56 md:h-[500px] object-cover transition-transform duration-700 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-10">
+            
+            <div class="flex-1 space-y-8">
+                <p class="text-lg md:text-xl font-bold text-slate-900 leading-relaxed border-l-4 border-green-500 pl-4">
+                    High blood pressure, or hypertension, is a condition where the pressure of blood against your artery walls is consistently too high, leading to long-term health risks.
+                </p>
+
+                <h2 class="text-2xl md:text-3xl font-black text-slate-900">Why the "Silent" Name?</h2>
+                <p class="text-slate-600 leading-relaxed">
+                    It earns the title because most people don't feel anything. No headaches, no dizziness, until something major happens. It silently strains the heart and damages blood vessels.
+                </p>
+
+                
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
+                    <div class="p-6 rounded-3xl bg-green-50 border border-green-100 flex flex-col items-start hover:shadow-lg transition-all">
+                        <div class="w-12 h-12 bg-green-600 text-white rounded-2xl flex items-center justify-center mb-4">
+                            <i class="ri-health-book-line text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-green-900 mb-2">The Causes</h3>
+                        <p class="text-xs text-green-700/80 leading-relaxed">High sodium diet, obesity, stress, and genetics are the primary triggers for modern hypertension.</p>
+                    </div>
+                    <div class="p-6 rounded-3xl bg-orange-50 border border-orange-100 flex flex-col items-start hover:shadow-lg transition-all">
+                        <div class="w-12 h-12 bg-orange-500 text-white rounded-2xl flex items-center justify-center mb-4">
+                            <i class="ri-heart-3-line text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-orange-900 mb-2">Prevention</h3>
+                        <p class="text-xs text-orange-700/80 leading-relaxed">Regular screening, balanced diet (DASH), and maintaining a healthy BMI can save lives.</p>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl md:text-3xl font-black text-slate-900">Knowing Your Numbers</h2>
+                <p class="text-slate-600 text-sm md:text-base">Understanding these levels is the first step to taking control of your cardiovascular health.</p>
+
+                <div class="overflow-x-auto rounded-3xl border border-slate-200 shadow-xl bg-white mb-8">
+                    <table class="w-full text-left min-w-[300px]">
+                        <thead class="bg-slate-900 text-white text-[10px] md:text-xs uppercase tracking-widest font-black">
+                            <tr>
+                                <th class="p-4 md:p-5">Stage</th>
+                                <th class="p-4 md:p-5">Systolic</th>
+                                <th class="p-4 md:p-5">Diastolic</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-xs md:text-sm font-bold">
+                            <tr>
+                                <td class="p-4 text-green-600 italic">Normal</td>
+                                <td class="p-4">&lt; 120</td>
+                                <td class="p-4">&lt; 80</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-orange-500 italic">Elevated</td>
+                                <td class="p-4">120 - 129</td>
+                                <td class="p-4">&lt; 80</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-red-600 italic">Stage 1</td>
+                                <td class="p-4">130 - 139</td>
+                                <td class="p-4">80 - 89</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                
+            </div>
+
+            <aside class="w-full lg:w-80">
+                <div class="sticky top-24 space-y-6">
+                    <div class="p-6 md:p-8 rounded-[2.5rem] bg-slate-900 text-white shadow-2xl relative overflow-hidden group">
+                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-orange-500/20 rounded-full blur-3xl group-hover:scale-150 transition-all duration-700"></div>
+                        <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                            <span class="w-1.5 h-6 bg-orange-500 rounded-full"></span> Take Action
+                        </h3>
+                        <ul class="space-y-4 text-xs md:text-sm text-slate-300">
+                            <li class="flex items-center gap-3">
+                                <i class="ri-check-line text-orange-500"></i> Cut down on processed foods
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ri-check-line text-orange-500"></i> Move for 30 mins every day
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ri-check-line text-orange-500"></i> Track BP at home regularly
+                            </li>
+                        </ul>
+                        <button class="w-full mt-8 py-4 bg-orange-500 text-white rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-white hover:text-orange-500 transition-all">
+                            Book Consultant
+                        </button>
+                    </div>
+
+                    <div class="bg-green-100 p-6 rounded-[2rem] border border-green-200 text-center">
+                        <h4 class="text-green-900 font-bold mb-2">Have Questions?</h4>
+                        <p class="text-green-800/60 text-[10px] mb-4 uppercase font-black">Talk to Dr. Jagadeesh directly</p>
+                        <a href="https://wa.me/919999999999" class="block w-full py-3 bg-white text-green-600 rounded-xl font-bold text-sm shadow-sm">
+                            <i class="ri-whatsapp-line"></i> WhatsApp Now
+                        </a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-slate-100 py-10 px-6 text-center">
+        <p class="text-slate-400 text-[10px] italic mb-4 max-w-sm mx-auto leading-relaxed">
+            *This content is intended for informational purposes only and does not substitute professional medical advice.
+        </p>
+        <p class="text-slate-900 font-bold text-xs">© 2026 Dr. Jagadeesh Kumar. Healthy Living Blog.</p>
+    </footer>
+
+</body>
+</html>
